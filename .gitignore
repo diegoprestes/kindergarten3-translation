@@ -1,0 +1,40 @@
+# Python environments
+.venv/
+bin/
+lib/
+include/
+share/
+pyvenv.cfg
+__pycache__/
+*.pyc
+.Python
+
+# OS and secrets
+.DS_Store
+.env
+.env.*
+
+# Local game data, translations and generated patches
+backup/
+patched/
+patched_ui/
+patched_static_fonts/
+patched_fonts/
+translations/
+KG3Dialogue.json
+KG3Dialogue.zip
+reports/
+interface_inspection/
+dialogues_result.txt
+*_report.json
+
+# Unity / game binaries, wherever they appear
+*.assets
+*.resS
+*.dll
+*.bundle
+level*
+*.zip
+
+# Regeneration checks
+.verify-tmp/
